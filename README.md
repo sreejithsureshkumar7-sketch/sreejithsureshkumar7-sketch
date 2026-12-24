@@ -1,100 +1,44 @@
 <p align="center">
-  <img src="./Banner.jpg" width="100%" alt="GitHub Banner"/>
+  <img src="./banner.svg" width="100%" alt="Sreejith S — CodeQor Founder" />
 </p>
 
-<div align="center">
+# Sreejith S
 
-# 👋 Hi, I'm Sreejith Sureshkumar
+**CodeQor Founder** · Web &amp; app developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=26&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Firebase;Always+Learning+New+Technologies" />
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=sreejithsureshkumar7-sketch&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-</p>
-
-</div>
+2nd-year Computer Science student at Madha Arts and Science College, Chennai, India. I build web apps, Android apps and games — from a college attendance system to live event media and city-builder games.
 
 ---
 
-# 🚀 About Me
+## Selected work
 
-🎓 B.Sc Computer Science Student
+| Project | What it is |
+| --- | --- |
+| [Madha Attendance](https://github.com/sreejithsureshkumar7-sketch/update-MASC) | Attendance app and web system for Madha Arts and Science College |
+| CodeQor EventLive *(private repository)* | College event media app — phone photos and videos upload live to an event gallery |
+| Population City *(private repository)* | Godot city-builder game |
+| Zombie City Survival | Godot survival game |
+| Turbo World Adventure | Godot mission car game |
+| [CodeQor](https://github.com/sreejithsureshkumar7-sketch/CodeQor) | CodeQor |
+| [LegalEase](https://github.com/sreejithsureshkumar7-sketch/LegalEase) | LegalEase |
+| [REVERSEMARKET](https://github.com/sreejithsureshkumar7-sketch/REVERSEMARKET---Needs-First-Smart-Marketplace) | Needs-first smart marketplace |
+| [EventMediaHub](https://github.com/sreejithsureshkumar7-sketch/EventMediaHub) | Event media hub |
 
-💻 Full Stack Developer
+## More projects
 
-🎨 UI/UX Designer
-
-🌱 Currently Learning React.js, Node.js, MongoDB
-
-📍 Chennai, India
-
----
-
-# 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,firebase,java,python,cpp,git,github,figma,vscode"/>
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sreejithsureshkumar7-sketch&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreejithsureshkumar7-sketch&layout=compact&theme=tokyonight"/>
-
-</p>
+- [Padippu Nanban](https://github.com/sreejithsureshkumar7-sketch/padippu-nanban)
+- [Uyir Nanban](https://github.com/sreejithsureshkumar7-sketch/uyir-nanban)
+- [File Nanban](https://github.com/sreejithsureshkumar7-sketch/file-nanban)
+- [Arivu AI](https://github.com/sreejithsureshkumar7-sketch/arivu-ai)
+- [EnglishVerse — World of English Language &amp; Literature](https://github.com/sreejithsureshkumar7-sketch/EnglishVerse-World-of-English-Language-Literature)
+- [TAMIL — The Living Heritage](https://github.com/sreejithsureshkumar7-sketch/TAMIL-The-Living-Heritage-)
 
 ---
 
-# 🔥 GitHub Streak
+## Connect
 
-<p align="center">
+- GitHub: [sreejithsureshkumar7-sketch](https://github.com/sreejithsureshkumar7-sketch)
+- Email: [sreejithsureshkumar7@gmail.com](mailto:sreejithsureshkumar7@gmail.com)
+- LinkedIn: [Sreejith Sureshkumar](https://www.linkedin.com/in/sreejith-sureshkumar-920667405)
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sreejithsureshkumar7-sketch&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sreejithsureshkumar7-sketch&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-⭐ Madha Attendance Pro
-
-⭐ Chat Application
-
-⭐ AI Skill Lab
-
-⭐ Portfolio Website
-
-⭐ College Website
-
-⭐ ScanDrive
-
----
-
-# 🌐 Connect With Me
-
-📧 Email:
-**sreejithsureshkumar7@gmail.com**
-
-💼 LinkedIn:
-**https://www.linkedin.com/in/sreejith-sureshkumar-920667405**
-
----
-
-<div align="center">
-
-### ⭐ Keep Learning • Keep Building • Keep Growing ⭐
-
-</div>
+<p align="center"><sub>BUILD · SHIP · IMPROVE</sub></p>
