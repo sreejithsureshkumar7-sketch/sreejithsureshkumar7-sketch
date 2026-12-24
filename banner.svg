@@ -23,10 +23,10 @@
     <circle cx="177" cy="231" r="69" fill="#e8590c" opacity="0.14"/>
     <circle cx="317" cy="321" r="34" fill="#ffa07a" opacity="0.16"/>
   <rect x="0" y="348" width="1200" height="12" fill="url(#bar)"/>
-  <text x="600" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="bold" letter-spacing="4" fill="#5e2b12">SREEJITH S</text>
-  <text x="600" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#e8590c">CodeQor Founder | Web &amp; App Developer</text>
-  <text x="600" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#5e2b12" opacity="0.85">Madha Arts and Science College, Chennai · Computer Science</text>
-  <rect x="360" y="252" width="480" height="44" rx="22" fill="#e8590c" opacity="0.92"/>
-  <text x="600" y="281" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#fff3e6">Thursday, 24 December 2026 · Style 24/30 Peach Cream</text>
-  <text x="600" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#5e2b12" opacity="0.75">BUILD · SHIP · IMPROVE</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="bold" letter-spacing="4" fill="#5e2b12">SREEJITH S</text>
+  <text x="600" y="176" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#e8590c">CodeQor Founder | Web &amp; App Developer</text>
+  <text x="600" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#5e2b12" opacity="0.9">Madha Arts and Science College, Chennai · Computer Science</text>
+  <rect x="242" y="240" width="717" height="48" rx="24" fill="#e8590c"/>
+  <text x="600" y="271" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#ffffff">Thursday, 24 December 2026 · Style 24/30 Peach Cream</text>
+  <text x="600" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#5e2b12" opacity="0.8">BUILD · SHIP · IMPROVE</text>
 </svg>
