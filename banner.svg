@@ -1,41 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="Sreejith S — CodeQor Founder">
-  <rect width="1280" height="520" fill="#0F0F10"/>
-  <circle cx="1180" cy="-40" r="190" fill="none" stroke="#F5F0E8" stroke-opacity="0.14" stroke-width="1"/>
-  <line x1="1192" y1="150" x2="1192" y2="430" stroke="#FF5C1C" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="1192" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#FF5C1C">+</text>
-
-  <line x1="84" y1="96" x2="112" y2="96" stroke="#FF5C1C" stroke-width="2"/>
-  <text x="126" y="102" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5" fill="#F5F0E8">PORTFOLIO&#160;&#160;/&#160;&#160;README</text>
-
-  <text x="80" y="238" font-family="Georgia, 'Times New Roman', serif" font-size="112" fill="#F5F0E8">Sreejith S</text>
-  <text x="84" y="302" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700"><tspan fill="#FF5C1C">CodeQor</tspan><tspan fill="#F5F0E8" font-weight="400">&#160;Founder</tspan></text>
-  <line x1="84" y1="336" x2="300" y2="336" stroke="#FF5C1C" stroke-width="4"/>
-
-  <g font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#F5F0E8">
-    <rect x="84" y="372" width="232" height="46" rx="23" fill="none" stroke="#F5F0E8" stroke-opacity="0.45"/>
-    <circle cx="110" cy="395" r="6" fill="#FF5C1C"/>
-    <text x="128" y="402">Madha Attendance</text>
-
-    <rect x="332" y="372" width="156" height="46" rx="23" fill="none" stroke="#F5F0E8" stroke-opacity="0.45"/>
-    <circle cx="358" cy="395" r="6" fill="#2AA198"/>
-    <text x="376" y="402">EventLive</text>
-
-    <rect x="504" y="372" width="192" height="46" rx="23" fill="none" stroke="#F5F0E8" stroke-opacity="0.45"/>
-    <circle cx="530" cy="395" r="6" fill="#F2B705"/>
-    <text x="548" y="402">Population City</text>
-  </g>
-
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="1010,330 945,395 1010,460" stroke="#F5F0E8" stroke-opacity="0.65" stroke-width="3"/>
-    <line x1="1062" y1="318" x2="1018" y2="472" stroke="#FF5C1C" stroke-width="3"/>
-    <polyline points="1088,330 1153,395 1088,460" stroke="#F5F0E8" stroke-opacity="0.65" stroke-width="3"/>
-  </g>
-
-  <g fill="#FF5C1C">
-    <rect x="84" y="478" width="10" height="10"/>
-    <rect x="102" y="478" width="10" height="10" fill-opacity="0.65"/>
-    <rect x="120" y="478" width="10" height="10" fill="#F5F0E8"/>
-  </g>
-  <line x1="146" y1="483" x2="330" y2="483" stroke="#F5F0E8" stroke-opacity="0.35"/>
-  <text x="1192" y="490" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4" fill="#F5F0E8">BUILD&#160;&#160;<tspan fill="#FF5C1C">•</tspan>&#160;&#160;SHIP&#160;&#160;<tspan fill="#FF5C1C">•</tspan>&#160;&#160;IMPROVE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sreejith S — CodeQor Founder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3e6"/>
+      <stop offset="1" stop-color="#ffe0cc"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8590c"/>
+      <stop offset="1" stop-color="#ffa07a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+    <circle cx="272" cy="176" r="54" fill="#e8590c" opacity="0.14"/>
+    <circle cx="412" cy="266" r="27" fill="#ffa07a" opacity="0.16"/>
+    <circle cx="469" cy="243" r="71" fill="#e8590c" opacity="0.14"/>
+    <circle cx="609" cy="333" r="35" fill="#ffa07a" opacity="0.16"/>
+    <circle cx="666" cy="310" r="88" fill="#e8590c" opacity="0.14"/>
+    <circle cx="806" cy="40" r="44" fill="#ffa07a" opacity="0.16"/>
+    <circle cx="863" cy="97" r="35" fill="#e8590c" opacity="0.14"/>
+    <circle cx="1003" cy="187" r="17" fill="#ffa07a" opacity="0.16"/>
+    <circle cx="1060" cy="164" r="52" fill="#e8590c" opacity="0.14"/>
+    <circle cx="0" cy="254" r="26" fill="#ffa07a" opacity="0.16"/>
+    <circle cx="177" cy="231" r="69" fill="#e8590c" opacity="0.14"/>
+    <circle cx="317" cy="321" r="34" fill="#ffa07a" opacity="0.16"/>
+  <rect x="0" y="348" width="1200" height="12" fill="url(#bar)"/>
+  <text x="600" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="bold" letter-spacing="4" fill="#5e2b12">SREEJITH S</text>
+  <text x="600" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#e8590c">CodeQor Founder | Web &amp; App Developer</text>
+  <text x="600" y="226" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#5e2b12" opacity="0.85">Madha Arts and Science College, Chennai · Computer Science</text>
+  <rect x="360" y="252" width="480" height="44" rx="22" fill="#e8590c" opacity="0.92"/>
+  <text x="600" y="281" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#fff3e6">Thursday, 24 December 2026 · Style 24/30 Peach Cream</text>
+  <text x="600" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#5e2b12" opacity="0.75">BUILD · SHIP · IMPROVE</text>
 </svg>
