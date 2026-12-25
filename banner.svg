@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sreejith S — CodeQor Founder">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff3e6"/>
-      <stop offset="1" stop-color="#ffe0cc"/>
+      <stop offset="0" stop-color="#0d0d2b"/>
+      <stop offset="1" stop-color="#25255e"/>
     </linearGradient>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#e8590c"/>
-      <stop offset="1" stop-color="#ffa07a"/>
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="360" fill="url(#bg)"/>
-    <circle cx="272" cy="176" r="54" fill="#e8590c" opacity="0.14"/>
-    <circle cx="412" cy="266" r="27" fill="#ffa07a" opacity="0.16"/>
-    <circle cx="469" cy="243" r="71" fill="#e8590c" opacity="0.14"/>
-    <circle cx="609" cy="333" r="35" fill="#ffa07a" opacity="0.16"/>
-    <circle cx="666" cy="310" r="88" fill="#e8590c" opacity="0.14"/>
-    <circle cx="806" cy="40" r="44" fill="#ffa07a" opacity="0.16"/>
-    <circle cx="863" cy="97" r="35" fill="#e8590c" opacity="0.14"/>
-    <circle cx="1003" cy="187" r="17" fill="#ffa07a" opacity="0.16"/>
-    <circle cx="1060" cy="164" r="52" fill="#e8590c" opacity="0.14"/>
-    <circle cx="0" cy="254" r="26" fill="#ffa07a" opacity="0.16"/>
-    <circle cx="177" cy="231" r="69" fill="#e8590c" opacity="0.14"/>
-    <circle cx="317" cy="321" r="34" fill="#ffa07a" opacity="0.16"/>
+    <circle cx="325" cy="205" r="61" fill="#818cf8" opacity="0.14"/>
+    <circle cx="465" cy="295" r="30" fill="#c7d2fe" opacity="0.16"/>
+    <circle cx="522" cy="272" r="78" fill="#818cf8" opacity="0.14"/>
+    <circle cx="662" cy="2" r="39" fill="#c7d2fe" opacity="0.16"/>
+    <circle cx="719" cy="59" r="95" fill="#818cf8" opacity="0.14"/>
+    <circle cx="859" cy="149" r="47" fill="#c7d2fe" opacity="0.16"/>
+    <circle cx="916" cy="126" r="42" fill="#818cf8" opacity="0.14"/>
+    <circle cx="1056" cy="216" r="21" fill="#c7d2fe" opacity="0.16"/>
+    <circle cx="1113" cy="193" r="59" fill="#818cf8" opacity="0.14"/>
+    <circle cx="53" cy="283" r="29" fill="#c7d2fe" opacity="0.16"/>
+    <circle cx="230" cy="260" r="76" fill="#818cf8" opacity="0.14"/>
+    <circle cx="370" cy="350" r="38" fill="#c7d2fe" opacity="0.16"/>
   <rect x="0" y="348" width="1200" height="12" fill="url(#bar)"/>
-  <text x="600" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="bold" letter-spacing="4" fill="#5e2b12">SREEJITH S</text>
-  <text x="600" y="176" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#e8590c">CodeQor Founder | Web &amp; App Developer</text>
-  <text x="600" y="218" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#5e2b12" opacity="0.9">Madha Arts and Science College, Chennai · Computer Science</text>
-  <rect x="242" y="240" width="717" height="48" rx="24" fill="#e8590c"/>
-  <text x="600" y="271" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#ffffff">Thursday, 24 December 2026 · Style 24/30 Peach Cream</text>
-  <text x="600" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#5e2b12" opacity="0.8">BUILD · SHIP · IMPROVE</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Verdana, sans-serif" font-size="84" font-weight="bold" letter-spacing="4" fill="#ececff">SREEJITH S</text>
+  <text x="600" y="176" text-anchor="middle" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#818cf8">CodeQor Founder | Web &amp; App Developer</text>
+  <text x="600" y="218" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#ececff" opacity="0.9">Madha Arts and Science College, Chennai · Computer Science</text>
+  <rect x="248" y="240" width="704" height="48" rx="24" fill="#818cf8"/>
+  <text x="600" y="271" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Friday, 25 December 2026 · Style 25/30 Indigo Night</text>
+  <text x="600" y="326" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" letter-spacing="6" fill="#ececff" opacity="0.8">BUILD · SHIP · IMPROVE</text>
 </svg>

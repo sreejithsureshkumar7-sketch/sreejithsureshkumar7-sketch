@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Connect">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff3e6"/>
-      <stop offset="1" stop-color="#ffe0cc"/>
+      <stop offset="0" stop-color="#0d0d2b"/>
+      <stop offset="1" stop-color="#25255e"/>
     </linearGradient>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#e8590c"/>
-      <stop offset="1" stop-color="#ffa07a"/>
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="140" rx="18" fill="url(#bg)"/>
-    <circle cx="948" cy="58" r="50" fill="#e8590c" opacity="0.16"/>
-    <circle cx="1038" cy="108" r="25" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="1099" cy="101" r="19" fill="#e8590c" opacity="0.16"/>
-    <circle cx="1189" cy="11" r="9" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="130" cy="40" r="30" fill="#e8590c" opacity="0.16"/>
-    <circle cx="220" cy="90" r="15" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="281" cy="83" r="41" fill="#e8590c" opacity="0.16"/>
-    <circle cx="371" cy="133" r="20" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="432" cy="22" r="52" fill="#e8590c" opacity="0.16"/>
-    <circle cx="522" cy="72" r="26" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="583" cy="65" r="21" fill="#e8590c" opacity="0.16"/>
-    <circle cx="673" cy="115" r="10" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="734" cy="108" r="32" fill="#e8590c" opacity="0.16"/>
-    <circle cx="824" cy="18" r="16" fill="#ffa07a" opacity="0.18"/>
-    <circle cx="885" cy="47" r="43" fill="#e8590c" opacity="0.16"/>
-    <circle cx="975" cy="97" r="21" fill="#ffa07a" opacity="0.18"/>
+    <circle cx="985" cy="77" r="55" fill="#818cf8" opacity="0.16"/>
+    <circle cx="1075" cy="127" r="27" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="1136" cy="120" r="24" fill="#818cf8" opacity="0.16"/>
+    <circle cx="26" cy="30" r="12" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="167" cy="59" r="35" fill="#818cf8" opacity="0.16"/>
+    <circle cx="257" cy="109" r="17" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="318" cy="102" r="46" fill="#818cf8" opacity="0.16"/>
+    <circle cx="408" cy="12" r="23" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="469" cy="41" r="15" fill="#818cf8" opacity="0.16"/>
+    <circle cx="559" cy="91" r="7" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="620" cy="84" r="26" fill="#818cf8" opacity="0.16"/>
+    <circle cx="710" cy="134" r="13" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="771" cy="23" r="37" fill="#818cf8" opacity="0.16"/>
+    <circle cx="861" cy="73" r="18" fill="#c7d2fe" opacity="0.18"/>
+    <circle cx="922" cy="66" r="48" fill="#818cf8" opacity="0.16"/>
+    <circle cx="1012" cy="116" r="24" fill="#c7d2fe" opacity="0.18"/>
   <rect x="0" y="0" width="16" height="140" fill="url(#bar)"/>
   <rect x="0" y="130" width="1200" height="10" fill="url(#bar)"/>
-  <circle cx="92" cy="70" r="34" fill="#e8590c"/>
-  <text x="92" y="82" text-anchor="middle" font-size="32">🍑</text>
-  <text x="152" y="68" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#5e2b12">Connect</text>
-  <text x="154" y="104" font-family="Georgia, serif" font-size="21" fill="#e8590c">Say hello · Style 24/30 Peach Cream</text>
+  <circle cx="92" cy="70" r="34" fill="#818cf8"/>
+  <text x="92" y="82" text-anchor="middle" font-size="32">🌙</text>
+  <text x="152" y="68" font-family="Verdana, sans-serif" font-size="44" font-weight="bold" fill="#ececff">Connect</text>
+  <text x="154" y="104" font-family="Verdana, sans-serif" font-size="21" fill="#818cf8">Say hello · Style 25/30 Indigo Night</text>
 </svg>
