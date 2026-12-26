@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="./banner.svg?v=20261225-25" width="100%" alt="Sreejith S — CodeQor Founder" />
+  <img src="./banner.svg?v=20261226-26" width="100%" alt="Sreejith S — CodeQor Founder" />
 </p>
 
-<p align="center"><a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Friday, 25 December 2026" src="https://img.shields.io/badge/Friday%2C%2025%20December%202026-818cf8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Style 25/30 Indigo Night" src="https://img.shields.io/badge/Style%2025%2F30%20Indigo%20Night-c7d2fe?style=for-the-badge&amp;logoColor=white" /></a></p>
+<p align="center"><a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Saturday, 26 December 2026" src="https://img.shields.io/badge/Saturday%2C%2026%20December%202026-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Style 26/30 Turquoise" src="https://img.shields.io/badge/Style%2026%2F30%20Turquoise-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a></p>
 
 <p align="center"><sub>My profile changes style every day — 30 styles, one for each day of the month.</sub></p>
 
-<img src="./divider.svg?v=20261225-25" width="100%" alt="" />
+<img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
-<img src="./section-about.svg?v=20261225-25" width="100%" alt="About Me" />
+<img src="./section-about.svg?v=20261226-26" width="100%" alt="About Me" />
 
-| 🌙 About | Details |
+| 🐚 About | Details |
 | --- | --- |
 | **Name** | Sreejith S |
 | **Role** | CodeQor Founder · Web &amp; app developer |
@@ -18,28 +18,28 @@
 | **I build** | Web apps, Android apps and games — college attendance system, live event media, study apps, city-builder games |
 | **Motto** | BUILD · SHIP · IMPROVE |
 
-<img src="./divider.svg?v=20261225-25" width="100%" alt="" />
+<img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
-<img src="./section-featured.svg?v=20261225-25" width="100%" alt="Featured Projects" />
+<img src="./section-featured.svg?v=20261226-26" width="100%" alt="Featured Projects" />
 
 | Project | What it is | Open |
 | --- | --- | --- |
-| 🎓 **Madha Attendance** | Attendance app + web system for Madha Arts and Science College | <a href="https://github.com/sreejithsureshkumar7-sketch/update-MASC"><img alt="Repo" src="https://img.shields.io/badge/Repo-c7d2fe?style=for-the-badge&amp;logoColor=white" /></a> |
-| 📸 **CodeQor EventLive** | College event media app — phone photos/videos upload live to an event gallery | <a href="https://codeqor-eventlive.onrender.com"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
-| 📚 **Padippu Nanban** | Study app — real exam notes, coding practice, English practice | <a href="https://padippu-nanban-codeqor.onrender.com"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
-| 📖 **EnglishVerse** | Madha College English Department digital library & literary exhibition | <a href="https://sreejithsureshkumar7-sketch.github.io/EnglishVerse-World-of-English-Language-Literature/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
-| 🛕 **TAMIL — The Living Heritage** | Tamil Department heritage website | <a href="https://sreejithsureshkumar7-sketch.github.io/TAMIL-The-Living-Heritage-/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
-| 🤖 **Arivu AI** | AI chat assistant web app | <a href="https://sreejithsureshkumar7-sketch.github.io/arivu-ai/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
-| 🏝️ **3D Island Portfolio** | Three.js 3D island portfolio with guided tour + minimap | <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-3d-island-prtofolio/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
-| 💼 **Main Portfolio** | Sreejith S portfolio website | <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-818cf8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 🎓 **Madha Attendance** | Attendance app + web system for Madha Arts and Science College | <a href="https://github.com/sreejithsureshkumar7-sketch/update-MASC"><img alt="Repo" src="https://img.shields.io/badge/Repo-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a> |
+| 📸 **CodeQor EventLive** | College event media app — phone photos/videos upload live to an event gallery | <a href="https://codeqor-eventlive.onrender.com"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 📚 **Padippu Nanban** | Study app — real exam notes, coding practice, English practice | <a href="https://padippu-nanban-codeqor.onrender.com"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 📖 **EnglishVerse** | Madha College English Department digital library & literary exhibition | <a href="https://sreejithsureshkumar7-sketch.github.io/EnglishVerse-World-of-English-Language-Literature/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 🛕 **TAMIL — The Living Heritage** | Tamil Department heritage website | <a href="https://sreejithsureshkumar7-sketch.github.io/TAMIL-The-Living-Heritage-/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 🤖 **Arivu AI** | AI chat assistant web app | <a href="https://sreejithsureshkumar7-sketch.github.io/arivu-ai/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 🏝️ **3D Island Portfolio** | Three.js 3D island portfolio with guided tour + minimap | <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-3d-island-prtofolio/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
+| 💼 **Main Portfolio** | Sreejith S portfolio website | <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
 | 🏙️ **Population City** | Godot city-builder game | <img alt="Private" src="https://img.shields.io/badge/Private-555555?style=for-the-badge&amp;logoColor=white" /> |
 
-<img src="./divider.svg?v=20261225-25" width="100%" alt="" />
+<img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
-<img src="./section-all.svg?v=20261225-25" width="100%" alt="All Projects — Live Links" />
+<img src="./section-all.svg?v=20261226-26" width="100%" alt="All Projects — Live Links" />
 
 <details>
-<summary><b>🌙 Click to see all 66 project live links</b></summary>
+<summary><b>🐚 Click to see all 66 project live links</b></summary>
 
 | # | Project | Live link |
 | --- | --- | --- |
@@ -114,35 +114,35 @@
 
 <sub>Private / no public live link: Population City (private game repo), Madha Attendance &amp; Madha Students family (college systems), and 2 empty repos (hi, sreejith.). Some apps need their backend server for full features — the page opens on GitHub Pages, data features may need the server link.</sub>
 
-<img src="./divider.svg?v=20261225-25" width="100%" alt="" />
+<img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
-<img src="./section-skills.svg?v=20261225-25" width="100%" alt="Skills" />
+<img src="./section-skills.svg?v=20261226-26" width="100%" alt="Skills" />
 
 **Languages**
 
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=javascript" /> <img alt="Python" src="https://img.shields.io/badge/Python-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=python" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=html5" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=css3" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=javascript" /> <img alt="Python" src="https://img.shields.io/badge/Python-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=python" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=html5" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=css3" />
 
 **Web**
 
-<img alt="React" src="https://img.shields.io/badge/React-c7d2fe?style=for-the-badge&amp;logoColor=white&amp;logo=react" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-c7d2fe?style=for-the-badge&amp;logoColor=white&amp;logo=nodedotjs" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-c7d2fe?style=for-the-badge&amp;logoColor=white&amp;logo=firebase" />
+<img alt="React" src="https://img.shields.io/badge/React-7ff0ff?style=for-the-badge&amp;logoColor=white&amp;logo=react" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-7ff0ff?style=for-the-badge&amp;logoColor=white&amp;logo=nodedotjs" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-7ff0ff?style=for-the-badge&amp;logoColor=white&amp;logo=firebase" />
 
 **Mobile & Games**
 
-<img alt="Android" src="https://img.shields.io/badge/Android-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=android" /> <img alt="Godot" src="https://img.shields.io/badge/Godot-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=godotengine" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-818cf8?style=for-the-badge&amp;logoColor=white&amp;logo=threedotjs" />
+<img alt="Android" src="https://img.shields.io/badge/Android-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=android" /> <img alt="Godot" src="https://img.shields.io/badge/Godot-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=godotengine" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-2ee6c8?style=for-the-badge&amp;logoColor=white&amp;logo=threedotjs" />
 
 **Tools**
 
-<img alt="Git" src="https://img.shields.io/badge/Git-c7d2fe?style=for-the-badge&amp;logoColor=white&amp;logo=git" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-c7d2fe?style=for-the-badge&amp;logoColor=white&amp;logo=github" />
+<img alt="Git" src="https://img.shields.io/badge/Git-7ff0ff?style=for-the-badge&amp;logoColor=white&amp;logo=git" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-7ff0ff?style=for-the-badge&amp;logoColor=white&amp;logo=github" />
 
-<img src="./divider.svg?v=20261225-25" width="100%" alt="" />
+<img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
-<img src="./section-contact.svg?v=20261225-25" width="100%" alt="Connect" />
+<img src="./section-contact.svg?v=20261226-26" width="100%" alt="Connect" />
 
 <p align="center">
-<a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-818cf8?style=for-the-badge&amp;logoColor=white" /></a>
-<a href="mailto:sreejithsureshkumar7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-c7d2fe?style=for-the-badge&amp;logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/sreejith-sureshkumar-920667405"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-818cf8?style=for-the-badge&amp;logoColor=white" /></a>
-<a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-c7d2fe?style=for-the-badge&amp;logoColor=white" /></a>
+<a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a>
+<a href="mailto:sreejithsureshkumar7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/sreejith-sureshkumar-920667405"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a>
+<a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a>
 </p>
 
 - GitHub: [sreejithsureshkumar7-sketch](https://github.com/sreejithsureshkumar7-sketch)
@@ -150,6 +150,6 @@
 - LinkedIn: [Sreejith Sureshkumar](https://www.linkedin.com/in/sreejith-sureshkumar-920667405)
 - Portfolio: https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/
 
-<img src="./divider.svg?v=20261225-25" width="100%" alt="" />
+<img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
-<p align="center"><sub>BUILD · SHIP · IMPROVE · Friday, 25 December 2026 · Style 25/30 Indigo Night</sub></p>
+<p align="center"><sub>BUILD · SHIP · IMPROVE · Saturday, 26 December 2026 · Style 26/30 Turquoise</sub></p>
