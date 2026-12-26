@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Saturday, 26 December 2026" src="https://img.shields.io/badge/Saturday%2C%2026%20December%202026-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Style 26/30 Turquoise" src="https://img.shields.io/badge/Style%2026%2F30%20Turquoise-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a></p>
 
-<p align="center"><sub>🪷 10 Tamil goddess + 🔱 10 Tamil gods move one-by-one · projects move &amp; are selectable · style changes daily — 30 styles.</sub></p>
+<p align="center"><sub>🪷 10 Tamil goddess + 🔱 10 Tamil gods move one-by-one · projects move &amp; are selectable · style changes daily — 30 styles · 82 GitHub repos · 66 project live links.</sub></p>
 
 <img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
@@ -155,5 +155,31 @@
 - Portfolio: https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/
 
 <img src="./divider.svg?v=20261226-26" width="100%" alt="" />
+
+<details>
+<summary><b>🪷 God &amp; goddess image credits</b></summary>
+
+- **Meenakshi Amman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Kamakshi Amman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Visalakshi** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Mariamman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Karumariamman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Angala Parameswari** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Muthumariamman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Samayapuram Mariamman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Bannari Amman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Masani Amman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Murugan** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Shiva** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Vishnu** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Vinayagar** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Ayyappan** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Hanuman** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Rama** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Krishna** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Karuppasamy** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+- **Madurai Veeran** — Original illustration · Original AI illustration generated for Sreejith S · Muse image generation, 2026-12-26
+
+</details>
 
 <p align="center"><sub>BUILD · SHIP · IMPROVE · Saturday, 26 December 2026 · Style 26/30 Turquoise</sub></p>
