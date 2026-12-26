@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Saturday, 26 December 2026" src="https://img.shields.io/badge/Saturday%2C%2026%20December%202026-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Style 26/30 Turquoise" src="https://img.shields.io/badge/Style%2026%2F30%20Turquoise-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a></p>
 
-<p align="center"><sub>🪷 10 Tamil goddess + 🔱 10 Tamil gods move one-by-one · projects move &amp; are selectable · style changes daily — 30 styles · 82 GitHub repos · 66 project live links.</sub></p>
+<p align="center"><sub>🪷 10 Tamil goddess + 🔱 10 Tamil gods full-body images move one-by-one · projects move &amp; are selectable · style changes daily — 30 styles · 82 GitHub repos · 66 project live links.</sub></p>
 
 <img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
