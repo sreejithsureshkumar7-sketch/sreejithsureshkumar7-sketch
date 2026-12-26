@@ -1,32 +1,267 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sreejith S — CodeQor Founder">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Sreejith S — Tamil heritage moving profile, 10 goddess and 10 gods">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#04363b"/>
-      <stop offset="1" stop-color="#0a7d84"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2ee6c8"/>
-      <stop offset="1" stop-color="#7ff0ff"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04363b"/><stop offset="1" stop-color="#0a7d84"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8860b"/><stop offset="0.5" stop-color="#ffe082"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2ee6c8"/><stop offset="1" stop-color="#7ff0ff"/></linearGradient>
   </defs>
-  <rect width="1200" height="360" fill="url(#bg)"/>
-    <circle cx="378" cy="234" r="68" fill="#2ee6c8" opacity="0.14"/>
-    <circle cx="518" cy="324" r="34" fill="#7ff0ff" opacity="0.16"/>
-    <circle cx="575" cy="301" r="85" fill="#2ee6c8" opacity="0.14"/>
-    <circle cx="715" cy="31" r="42" fill="#7ff0ff" opacity="0.16"/>
-    <circle cx="772" cy="88" r="32" fill="#2ee6c8" opacity="0.14"/>
-    <circle cx="912" cy="178" r="16" fill="#7ff0ff" opacity="0.16"/>
-    <circle cx="969" cy="155" r="49" fill="#2ee6c8" opacity="0.14"/>
-    <circle cx="1109" cy="245" r="24" fill="#7ff0ff" opacity="0.16"/>
-    <circle cx="86" cy="222" r="66" fill="#2ee6c8" opacity="0.14"/>
-    <circle cx="226" cy="312" r="33" fill="#7ff0ff" opacity="0.16"/>
-    <circle cx="283" cy="289" r="83" fill="#2ee6c8" opacity="0.14"/>
-    <circle cx="423" cy="19" r="41" fill="#7ff0ff" opacity="0.16"/>
-  <rect x="0" y="348" width="1200" height="12" fill="url(#bar)"/>
-  <text x="600" y="122" text-anchor="middle" font-family="Verdana, sans-serif" font-size="84" font-weight="bold" letter-spacing="4" fill="#e6fffd">SREEJITH S</text>
-  <text x="600" y="176" text-anchor="middle" font-family="Verdana, sans-serif" font-size="30" font-weight="bold" fill="#2ee6c8">CodeQor Founder | Web &amp; App Developer</text>
-  <text x="600" y="218" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#e6fffd" opacity="0.9">Madha Arts and Science College, Chennai · Computer Science</text>
-  <rect x="254" y="240" width="692" height="48" rx="24" fill="#2ee6c8"/>
-  <text x="600" y="271" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" font-weight="bold" fill="#111111">Saturday, 26 December 2026 · Style 26/30 Turquoise</text>
-  <text x="600" y="326" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" letter-spacing="6" fill="#e6fffd" opacity="0.8">BUILD · SHIP · IMPROVE</text>
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="#12082e" opacity="0.45"/>
+  <circle cx="40" cy="30" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="30;4;30" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="137" cy="91" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="91;65;91" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="234" cy="152" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="152;126;152" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="331" cy="213" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="213;187;213" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="428" cy="274" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="274;248;274" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="525" cy="335" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="335;309;335" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="622" cy="396" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="396;370;396" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="719" cy="457" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="457;431;457" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="816" cy="518" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="518;492;518" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="913" cy="19" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="19;-7;19" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="1010" cy="80" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="80;54;80" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="1107" cy="141" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="141;115;141" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="4" cy="202" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="202;176;202" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="101" cy="263" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="263;237;263" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="198" cy="324" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="324;298;324" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="295" cy="385" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="385;359;385" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="392" cy="446" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="446;420;446" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="489" cy="507" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="507;481;507" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="586" cy="8" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="8;-18;8" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="683" cy="69" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="69;43;69" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="780" cy="130" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="130;104;130" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="877" cy="191" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="191;165;191" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="974" cy="252" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="252;226;252" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="1071" cy="313" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="313;287;313" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="1168" cy="374" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="374;348;374" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="65" cy="435" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="435;409;435" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="162" cy="496" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="496;470;496" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="259" cy="557" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="557;531;557" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="356" cy="58" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="58;32;58" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="453" cy="119" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="119;93;119" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="550" cy="180" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="180;154;180" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="647" cy="241" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="241;215;241" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle><circle cx="744" cy="302" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="302;276;302" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="841" cy="363" r="2" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="363;337;363" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="938" cy="424" r="3" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="424;398;424" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="5s" repeatCount="indefinite"/></circle><circle cx="1035" cy="485" r="4" fill="#ffd54f" opacity="0.7"><animate attributeName="cy" values="485;459;485" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.95;0.2" dur="6s" repeatCount="indefinite"/></circle>
+  <rect x="505" y="118" width="190" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/><rect x="516" y="103" width="168" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/><rect x="527" y="88" width="146" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/><rect x="538" y="73" width="124" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/><rect x="549" y="58" width="102" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/><rect x="560" y="43" width="80" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/><rect x="571" y="28" width="58" height="14" rx="3" fill="#3e2723" stroke="#ffd54f" stroke-width="1" opacity="0.9"/>
+  <text x="146" y="34" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffd54f">🪷 10 TAMIL GODDESS</text>
+  <text x="1054" y="34" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffd54f">🔱 10 TAMIL GODS</text>
+  <g>
+      <circle cx="78" cy="92" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="78" cy="92" r="36" fill="#c2185b" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="78" cy="86" r="12" fill="#ffe0b2"/>
+      <path d="M 66 73 L 71 61 L 78 70 L 85 61 L 90 73 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 58 120 Q 78 94 98 120 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="78" y="114" text-anchor="middle" font-size="18">🪷</text>
+      <text x="78" y="142" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Meenakshi</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="216" cy="92" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="3s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="216" cy="92" r="36" fill="#2e7d32" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="216" cy="86" r="12" fill="#ffe0b2"/>
+      <path d="M 204 73 L 209 61 L 216 70 L 223 61 L 228 73 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 196 120 Q 216 94 236 120 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="216" y="114" text-anchor="middle" font-size="18">🪷</text>
+      <text x="216" y="142" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Kamakshi</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="78" cy="196" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="78" cy="196" r="36" fill="#6a1b9a" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="78" cy="190" r="12" fill="#ffe0b2"/>
+      <path d="M 66 177 L 71 165 L 78 174 L 85 165 L 90 177 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 58 224 Q 78 198 98 224 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="78" y="218" text-anchor="middle" font-size="18">🪷</text>
+      <text x="78" y="246" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Visalakshi</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="216" cy="196" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="9s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="216" cy="196" r="36" fill="#d84315" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="216" cy="190" r="12" fill="#ffe0b2"/>
+      <path d="M 204 177 L 209 165 L 216 174 L 223 165 L 228 177 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 196 224 Q 216 198 236 224 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="216" y="218" text-anchor="middle" font-size="18">🪷</text>
+      <text x="216" y="246" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Mariamman</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="78" cy="300" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="12s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="78" cy="300" r="36" fill="#00838f" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="78" cy="294" r="12" fill="#ffe0b2"/>
+      <path d="M 66 281 L 71 269 L 78 278 L 85 269 L 90 281 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 58 328 Q 78 302 98 328 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="78" y="322" text-anchor="middle" font-size="18">🪷</text>
+      <text x="78" y="350" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Karumariamman</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="216" cy="300" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="15s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="15s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="216" cy="300" r="36" fill="#ad1457" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="216" cy="294" r="12" fill="#ffe0b2"/>
+      <path d="M 204 281 L 209 269 L 216 278 L 223 269 L 228 281 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 196 328 Q 216 302 236 328 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="216" y="322" text-anchor="middle" font-size="18">🪷</text>
+      <text x="216" y="350" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Angala Parameswari</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="78" cy="404" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="18s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="78" cy="404" r="36" fill="#ef6c00" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="78" cy="398" r="12" fill="#ffe0b2"/>
+      <path d="M 66 385 L 71 373 L 78 382 L 85 373 L 90 385 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 58 432 Q 78 406 98 432 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="78" y="426" text-anchor="middle" font-size="18">🪷</text>
+      <text x="78" y="454" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Muthumariamman</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="216" cy="404" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="21s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="21s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="216" cy="404" r="36" fill="#4527a0" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="216" cy="398" r="12" fill="#ffe0b2"/>
+      <path d="M 204 385 L 209 373 L 216 382 L 223 373 L 228 385 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 196 432 Q 216 406 236 432 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="216" y="426" text-anchor="middle" font-size="18">🪷</text>
+      <text x="216" y="454" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Samayapuram</text><text x="216" y="465" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Mariamman</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="78" cy="508" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="24s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="24s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="78" cy="508" r="36" fill="#00695c" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="78" cy="502" r="12" fill="#ffe0b2"/>
+      <path d="M 66 489 L 71 477 L 78 486 L 85 477 L 90 489 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 58 536 Q 78 510 98 536 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="78" y="530" text-anchor="middle" font-size="18">🪷</text>
+      <text x="78" y="558" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Bannari</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="216" cy="508" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="27s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="27s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="216" cy="508" r="36" fill="#b71c1c" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="216" cy="502" r="12" fill="#ffe0b2"/>
+      <path d="M 204 489 L 209 477 L 216 486 L 223 477 L 228 489 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 196 536 Q 216 510 236 536 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="216" y="530" text-anchor="middle" font-size="18">🪷</text>
+      <text x="216" y="558" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Masani</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g>
+  <g>
+      <circle cx="984" cy="92" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="984" cy="92" r="36" fill="#d84315" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="984" cy="86" r="12" fill="#ffe0b2"/>
+      <path d="M 972 73 L 977 61 L 984 70 L 991 61 L 996 73 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 964 120 Q 984 94 1004 120 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="984" y="114" text-anchor="middle" font-size="18">🔱</text>
+      <text x="984" y="142" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Murugan</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="1122" cy="92" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="3s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1122" cy="92" r="36" fill="#00838f" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="1122" cy="86" r="12" fill="#ffe0b2"/>
+      <path d="M 1110 73 L 1115 61 L 1122 70 L 1129 61 L 1134 73 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 1102 120 Q 1122 94 1142 120 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="1122" y="114" text-anchor="middle" font-size="18">🔱</text>
+      <text x="1122" y="142" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Shiva</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="984" cy="196" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="984" cy="196" r="36" fill="#ad1457" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="984" cy="190" r="12" fill="#ffe0b2"/>
+      <path d="M 972 177 L 977 165 L 984 174 L 991 165 L 996 177 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 964 224 Q 984 198 1004 224 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="984" y="218" text-anchor="middle" font-size="18">🔱</text>
+      <text x="984" y="246" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Vishnu</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="1122" cy="196" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="9s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1122" cy="196" r="36" fill="#ef6c00" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="1122" cy="190" r="12" fill="#ffe0b2"/>
+      <path d="M 1110 177 L 1115 165 L 1122 174 L 1129 165 L 1134 177 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 1102 224 Q 1122 198 1142 224 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="1122" y="218" text-anchor="middle" font-size="18">🔱</text>
+      <text x="1122" y="246" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Vinayagar</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="984" cy="300" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="12s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="984" cy="300" r="36" fill="#4527a0" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="984" cy="294" r="12" fill="#ffe0b2"/>
+      <path d="M 972 281 L 977 269 L 984 278 L 991 269 L 996 281 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 964 328 Q 984 302 1004 328 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="984" y="322" text-anchor="middle" font-size="18">🔱</text>
+      <text x="984" y="350" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Ayyappan</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="1122" cy="300" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="15s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="15s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1122" cy="300" r="36" fill="#00695c" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="1122" cy="294" r="12" fill="#ffe0b2"/>
+      <path d="M 1110 281 L 1115 269 L 1122 278 L 1129 269 L 1134 281 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 1102 328 Q 1122 302 1142 328 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="1122" y="322" text-anchor="middle" font-size="18">🔱</text>
+      <text x="1122" y="350" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Hanuman</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="984" cy="404" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="18s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="984" cy="404" r="36" fill="#b71c1c" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="984" cy="398" r="12" fill="#ffe0b2"/>
+      <path d="M 972 385 L 977 373 L 984 382 L 991 373 L 996 385 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 964 432 Q 984 406 1004 432 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="984" y="426" text-anchor="middle" font-size="18">🔱</text>
+      <text x="984" y="454" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Rama</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="1122" cy="404" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="21s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="21s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1122" cy="404" r="36" fill="#c2185b" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="1122" cy="398" r="12" fill="#ffe0b2"/>
+      <path d="M 1110 385 L 1115 373 L 1122 382 L 1129 373 L 1134 385 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 1102 432 Q 1122 406 1142 432 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="1122" y="426" text-anchor="middle" font-size="18">🔱</text>
+      <text x="1122" y="454" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Krishna</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="984" cy="508" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="24s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="24s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="984" cy="508" r="36" fill="#2e7d32" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="984" cy="502" r="12" fill="#ffe0b2"/>
+      <path d="M 972 489 L 977 477 L 984 486 L 991 477 L 996 489 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 964 536 Q 984 510 1004 536 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="984" y="530" text-anchor="middle" font-size="18">🔱</text>
+      <text x="984" y="558" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Karuppasamy</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5s" repeatCount="indefinite"/>
+    </g><g>
+      <circle cx="1122" cy="508" r="41" fill="none" stroke="#ffd54f" stroke-width="4" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="27s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="39;45;45;39;39" keyTimes="0;0.02;0.09;0.11;1" dur="30s" begin="27s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1122" cy="508" r="36" fill="#6a1b9a" stroke="#ffd54f" stroke-width="3"/>
+      <circle cx="1122" cy="502" r="12" fill="#ffe0b2"/>
+      <path d="M 1110 489 L 1115 477 L 1122 486 L 1129 477 L 1134 489 Z" fill="#ffd54f" stroke="#b8860b"/>
+      <path d="M 1102 536 Q 1122 510 1142 536 Z" fill="#fff3e0" opacity="0.92"/>
+      <text x="1122" y="530" text-anchor="middle" font-size="18">🔱</text>
+      <text x="1122" y="558" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#fff8e1">Madurai Veeran</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3s" repeatCount="indefinite"/>
+    </g>
+  <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#ffe082">ஓம் · தமிழ் பண்பாடு · கோவில் · கலை</text>
+  <text x="600" y="272" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold" letter-spacing="3" fill="url(#gold)">SREEJITH S</text>
+  <text x="600" y="318" text-anchor="middle" font-family="Verdana, sans-serif" font-size="27" font-weight="bold" fill="#2ee6c8">CodeQor Founder | Web &amp; App Developer</text>
+  <text x="600" y="352" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#ffffff" opacity="0.92">Madha Arts and Science College, Chennai · Computer Science</text>
+  <text x="600" y="392" text-anchor="middle" font-family="monospace" font-size="20" fill="#ffe082">&lt;/&gt; CODE · CULTURE · DEVOTION · INNOVATION &lt;/&gt;</text>
+  <rect x="392" y="416" width="416" height="46" rx="23" fill="#12082e" stroke="#ffd54f" stroke-width="2"/>
+  <text x="600" y="446" text-anchor="middle" font-family="monospace" font-size="19" fill="#ffffff">@sreejithsureshkumar7-sketch</text>
+  <rect x="274" y="486" width="653" height="48" rx="24" fill="#2ee6c8"/>
+  <text x="600" y="517" text-anchor="middle" font-family="Verdana, sans-serif" font-size="19" font-weight="bold" fill="#111111">Saturday, 26 December 2026 · Style 26/30 Turquoise</text>
+  <text x="600" y="572" text-anchor="middle" font-size="18" letter-spacing="5" fill="#ffe082">BUILD · SHIP · IMPROVE</text>
+  <text x="600" y="604" text-anchor="middle" font-size="16" fill="#ffffff" opacity="0.85">Goddess &amp; gods move one-by-one · projects below — click to select</text>
+  <rect x="0" y="628" width="1200" height="12" fill="url(#bar)"/>
 </svg>

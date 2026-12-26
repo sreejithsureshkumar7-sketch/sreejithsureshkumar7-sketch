@@ -1,35 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="About Me">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#04363b"/>
-      <stop offset="1" stop-color="#0a7d84"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2ee6c8"/>
-      <stop offset="1" stop-color="#7ff0ff"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="140" rx="18" fill="url(#bg)"/>
-    <circle cx="1022" cy="96" r="18" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="1112" cy="6" r="9" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="1173" cy="35" r="29" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="63" cy="85" r="14" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="204" cy="78" r="40" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="294" cy="128" r="20" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="355" cy="121" r="51" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="445" cy="31" r="25" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="506" cy="60" r="20" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="596" cy="110" r="10" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="657" cy="103" r="31" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="747" cy="13" r="15" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="808" cy="42" r="42" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="898" cy="92" r="21" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="959" cy="85" r="53" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="1049" cy="135" r="26" fill="#7ff0ff" opacity="0.18"/>
-  <rect x="0" y="0" width="16" height="140" fill="url(#bar)"/>
-  <rect x="0" y="130" width="1200" height="10" fill="url(#bar)"/>
-  <circle cx="92" cy="70" r="34" fill="#2ee6c8"/>
-  <text x="92" y="82" text-anchor="middle" font-size="32">🐚</text>
-  <text x="152" y="68" font-family="Verdana, sans-serif" font-size="44" font-weight="bold" fill="#e6fffd">About Me</text>
-  <text x="154" y="104" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Who I am · what I build · Style 26/30 Turquoise</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="About Me">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#04363b"/><stop offset="1" stop-color="#0a7d84"/></linearGradient></defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <text x="600" y="54" text-anchor="middle" font-family="Verdana, sans-serif" font-size="38" font-weight="bold" fill="#e6fffd">About Me · Style 26/30 Turquoise</text>
+  <g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.225;0.250;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="150" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Sreejith S</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">CodeQor Founder · Web and App Developer</text>
+          <text x="600" y="228" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">1 / 4 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.225;0.250;1" dur="12s" begin="3s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="150" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Madha College, Chennai</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">2nd-year Computer Science student</text>
+          <text x="600" y="228" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">2 / 4 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.225;0.250;1" dur="12s" begin="6s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="150" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">I build real apps</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Attendance · EventLive · study apps · games</text>
+          <text x="600" y="228" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">3 / 4 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.225;0.250;1" dur="12s" begin="9s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="150" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">BUILD · SHIP · IMPROVE</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Learning every day, building for real people</text>
+          <text x="600" y="228" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">4 / 4 · moving one-by-one</text>
+        </g><circle cx="549" cy="256" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="12s" begin="0s" repeatCount="indefinite"/></circle><circle cx="583" cy="256" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="12s" begin="3s" repeatCount="indefinite"/></circle><circle cx="617" cy="256" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="12s" begin="6s" repeatCount="indefinite"/></circle><circle cx="651" cy="256" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="12s" begin="9s" repeatCount="indefinite"/></circle>
 </svg>

@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Saturday, 26 December 2026" src="https://img.shields.io/badge/Saturday%2C%2026%20December%202026-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://github.com/sreejithsureshkumar7-sketch"><img alt="Style 26/30 Turquoise" src="https://img.shields.io/badge/Style%2026%2F30%20Turquoise-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a></p>
 
-<p align="center"><sub>My profile changes style every day — 30 styles, one for each day of the month.</sub></p>
+<p align="center"><sub>🪷 10 Tamil goddess + 🔱 10 Tamil gods move one-by-one · projects move &amp; are selectable · style changes daily — 30 styles.</sub></p>
 
 <img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 
@@ -33,6 +33,10 @@
 | 🏝️ **3D Island Portfolio** | Three.js 3D island portfolio with guided tour + minimap | <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-3d-island-prtofolio/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
 | 💼 **Main Portfolio** | Sreejith S portfolio website | <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/"><img alt="Live Link" src="https://img.shields.io/badge/Live%20Link-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> |
 | 🏙️ **Population City** | Godot city-builder game | <img alt="Private" src="https://img.shields.io/badge/Private-555555?style=for-the-badge&amp;logoColor=white" /> |
+
+<p align="center"><b>👆 Select a project — click to open:</b></p>
+
+<p align="center"><a href="https://github.com/sreejithsureshkumar7-sketch/update-MASC"><img alt="Madha Attendance" src="https://img.shields.io/badge/Madha%20Attendance-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://codeqor-eventlive.onrender.com"><img alt="CodeQor EventLive" src="https://img.shields.io/badge/CodeQor%20EventLive-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://padippu-nanban-codeqor.onrender.com"><img alt="Padippu Nanban" src="https://img.shields.io/badge/Padippu%20Nanban-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://sreejithsureshkumar7-sketch.github.io/EnglishVerse-World-of-English-Language-Literature/"><img alt="EnglishVerse" src="https://img.shields.io/badge/EnglishVerse-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://sreejithsureshkumar7-sketch.github.io/TAMIL-The-Living-Heritage-/"><img alt="TAMIL  The Living Heritage" src="https://img.shields.io/badge/TAMIL%20The%20Living%20Heritage-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://sreejithsureshkumar7-sketch.github.io/arivu-ai/"><img alt="Arivu AI" src="https://img.shields.io/badge/Arivu%20AI-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-3d-island-prtofolio/"><img alt="3D Island Portfolio" src="https://img.shields.io/badge/3D%20Island%20Portfolio-2ee6c8?style=for-the-badge&amp;logoColor=white" /></a> <a href="https://sreejithsureshkumar7-sketch.github.io/sreejith-s-portfolio/"><img alt="Main Portfolio" src="https://img.shields.io/badge/Main%20Portfolio-7ff0ff?style=for-the-badge&amp;logoColor=white" /></a> <img alt="Population City (private)" src="https://img.shields.io/badge/Population%20City%20%28private%29-555555?style=for-the-badge&amp;logoColor=white" /></p>
 
 <img src="./divider.svg?v=20261226-26" width="100%" alt="" />
 

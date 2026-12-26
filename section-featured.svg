@@ -1,35 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Featured Projects">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#04363b"/>
-      <stop offset="1" stop-color="#0a7d84"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2ee6c8"/>
-      <stop offset="1" stop-color="#7ff0ff"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="140" rx="18" fill="url(#bg)"/>
-    <circle cx="1022" cy="96" r="18" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="1112" cy="6" r="9" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="1173" cy="35" r="29" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="63" cy="85" r="14" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="204" cy="78" r="40" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="294" cy="128" r="20" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="355" cy="121" r="51" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="445" cy="31" r="25" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="506" cy="60" r="20" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="596" cy="110" r="10" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="657" cy="103" r="31" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="747" cy="13" r="15" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="808" cy="42" r="42" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="898" cy="92" r="21" fill="#7ff0ff" opacity="0.18"/>
-    <circle cx="959" cy="85" r="53" fill="#2ee6c8" opacity="0.16"/>
-    <circle cx="1049" cy="135" r="26" fill="#7ff0ff" opacity="0.18"/>
-  <rect x="0" y="0" width="16" height="140" fill="url(#bar)"/>
-  <rect x="0" y="130" width="1200" height="10" fill="url(#bar)"/>
-  <circle cx="92" cy="70" r="34" fill="#2ee6c8"/>
-  <text x="92" y="82" text-anchor="middle" font-size="32">🐚</text>
-  <text x="152" y="68" font-family="Verdana, sans-serif" font-size="44" font-weight="bold" fill="#e6fffd">Featured Projects</text>
-  <text x="154" y="104" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Flagship work · live links · Style 26/30 Turquoise</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Featured Projects — select below">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#04363b"/><stop offset="1" stop-color="#0a7d84"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <text x="600" y="54" text-anchor="middle" font-family="Verdana, sans-serif" font-size="38" font-weight="bold" fill="#e6fffd">Featured Projects — select below · Style 26/30 Turquoise</text>
+  <g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="0s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Madha Attendance</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Attendance app + web system for Madha Arts and Science College</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">1 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="3s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">CodeQor EventLive</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">College event media app — phone photos/videos upload live to an event gallery</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">2 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="6s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Padippu Nanban</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Study app — real exam notes, coding practice, English practice</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">3 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="9s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">EnglishVerse</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Madha College English Department digital library &amp; literary exhibition</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">4 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="12s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">TAMIL — The Living Heritage</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Tamil Department heritage website</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">5 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="15s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Arivu AI</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">AI chat assistant web app</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">6 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="18s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">3D Island Portfolio</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Three.js 3D island portfolio with guided tour + minimap</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">7 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="21s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Main Portfolio</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Sreejith S portfolio website</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">8 / 9 · moving one-by-one</text>
+        </g><g opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.100;0.111;1" dur="27s" begin="24s" repeatCount="indefinite"/>
+          <rect x="240" y="86" width="720" height="170" rx="24" fill="#ffffff" opacity="0.14" stroke="#2ee6c8" stroke-width="3"/>
+          <text x="600" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="40" font-weight="bold" fill="#e6fffd">Population City</text>
+          <text x="600" y="196" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" fill="#2ee6c8">Godot city-builder game</text>
+          <text x="600" y="248" text-anchor="middle" font-size="18" fill="#e6fffd" opacity="0.85">9 / 9 · moving one-by-one</text>
+        </g><circle cx="464" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="0s" repeatCount="indefinite"/></circle><circle cx="498" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="3s" repeatCount="indefinite"/></circle><circle cx="532" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="6s" repeatCount="indefinite"/></circle><circle cx="566" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="9s" repeatCount="indefinite"/></circle><circle cx="600" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="12s" repeatCount="indefinite"/></circle><circle cx="634" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="15s" repeatCount="indefinite"/></circle><circle cx="668" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="18s" repeatCount="indefinite"/></circle><circle cx="702" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="21s" repeatCount="indefinite"/></circle><circle cx="736" cy="276" r="7" fill="#2ee6c8" opacity="0.35"><animate attributeName="opacity" values="0.35;1;0.35" dur="27s" begin="24s" repeatCount="indefinite"/></circle>
 </svg>
